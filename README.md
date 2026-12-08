@@ -7,10 +7,10 @@ What will give you MyDS ?
 - Main Overlay :
   - Gap monitoring with adjascent groups
   - Rate & possible ETA with these groups
-  - Analysis of relays if the local group is relatively small, who are the motor, who are hidding etc...
+  - Analysis of relays if the local group is relatively small, who are the motors, who are hidding etc...
   - RealTime events detection and notification
 - Radio Overlay :
-  - Dedicated message from your Virtual 'Directeur Sportif' giving you important alerts & events along your race
+  - Dedicated message from your Virtual 'Directeur Sportif' giving you important alerts, events, motivations & advises along your race
 
 ## Downloads
 
