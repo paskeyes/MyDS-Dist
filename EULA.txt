@@ -1,6 +1,6 @@
 # MYDS – END USER LICENSE AGREEMENT (EULA)
 
-**Version:** 1.0  
+**Version:** actual version available in Github repository  
 **Application:** MyDS  
 **Software type:** Proprietary Windows desktop application  
 **License:** All rights reserved
@@ -190,6 +190,6 @@ For questions concerning this Agreement, licensing or authorization requests, pl
 
 ---
 
-**Copyright © [YEAR] [RIGHTS HOLDER]. All rights reserved.**
+**Copyright © [2026] [Paskeyes]. All rights reserved.**
 
 MyDS is proprietary software. No rights are granted except those expressly stated in this Agreement.
