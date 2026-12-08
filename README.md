@@ -2,7 +2,7 @@
 
 Welcome to the official distribution repository of MyDS.
 
-MyDS is a Windows desktop application dedicated to cycling race data analysis, monitoring and performance insights.
+MyDS is a Windows desktop application dedicated to cycling race data analysis, monitoring and performance insights on TrainingPeaks Virtual.
 
 ## Downloads
 
@@ -20,8 +20,10 @@ They may contain bugs, incomplete features or compatibility issues.
 
 1. Download the latest Windows executable from Releases.
 2. Check the SHA-256 checksum provided with the release.
-3. Run the downloaded executable.
-4. Follow the application instructions.
+3. Make sure you've activated "broadcast" in your TPV application.
+4. Modify the JSON file to adapt to your configuration
+5. Run the downloaded executable.
+6. Use the app ... at your own risk & pleasure ;)
 
 ## Version history
 
