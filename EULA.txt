@@ -1,89 +1,121 @@
 # MYDS – END USER LICENSE AGREEMENT (EULA)
 
-**Version:** actual version available in Github repository  
+**Version:** Version applicable published with the Software  
 **Application:** MyDS  
 **Software type:** Proprietary Windows desktop application  
+**Distribution model:** Freeware – Non-commercial use only  
 **License:** All rights reserved
 
 ---
 
-## 1. PURPOSE
+## 1. PURPOSE AND ACCEPTANCE
 
 This End User License Agreement ("Agreement") governs the downloading, installation and use of the MyDS software ("Software"), including its beta versions, updates and associated components.
+
+MyDS is proprietary software distributed free of charge in compiled executable form for personal, non-commercial use only.
+
+The Software may be made publicly available through official distribution channels, including the MyDS GitHub distribution repository.
+
+Public availability of the Software does not mean that its source code is publicly available or that the Software is open-source software.
 
 By downloading, installing or using the Software, you acknowledge that you have read and understood this Agreement and agree to its terms.
 
 If you do not agree with these terms, you must not install or use the Software.
 
-## 2. INTELLECTUAL PROPERTY
+## 2. INTELLECTUAL PROPERTY AND OWNERSHIP
 
-The Software is proprietary software.
+The Software is proprietary software protected by applicable intellectual property and copyright laws.
 
-All intellectual property rights relating to the Software remain the exclusive property of its author or legitimate rights holders.
+All intellectual property rights relating to MyDS remain the exclusive property of its author or legitimate rights holders, except for third-party components governed by their respective licenses.
 
 This includes, but is not limited to:
 
 - Source code and compiled code.
-- Software architecture and structure.
-- Algorithms and calculation methods.
-- Data processing and analysis methods.
-- User interface and graphical elements.
+- Software architecture, structure and organization.
+- Algorithms, calculation methods and processing logic.
+- Data processing, analysis and interpretation methods.
+- User interface, graphical elements and design.
 - Documentation and associated materials.
 - Names, trademarks and distinctive elements.
 
-The Software is protected by applicable intellectual property and copyright laws.
+The Software is distributed exclusively in compiled executable form. No source code, access to the source code, or right to obtain the source code is granted under this Agreement.
+
+The publication of executable files, documentation or other distribution materials on a public platform does not constitute a transfer, disclosure or license of the underlying source code or intellectual property.
 
 No ownership rights are transferred to the user under this Agreement.
 
-## 3. LICENSE GRANT
+All rights not expressly granted remain reserved by the rights holder.
 
-Subject to compliance with this Agreement, the author grants the user a limited, non-exclusive, non-transferable and non-sublicensable license to install and use the Software.
+## 3. LICENSE GRANT AND PERMITTED USE
 
-Unless expressly authorized otherwise in writing, this license is intended for personal, non-commercial use.
+Subject to compliance with this Agreement, the rights holder grants the user a limited, non-exclusive, non-transferable, non-sublicensable and revocable license to download, install and use the compiled Software free of charge.
+
+This license is strictly limited to personal, private and non-commercial use.
+
+For the purposes of this Agreement, non-commercial use means use that is not intended to generate commercial advantage, business revenue or financial compensation, whether directly or indirectly.
+
+The Software may be used for personal activities, private projects, recreational purposes and individual testing, provided that such use remains strictly non-commercial.
 
 The user is authorized to:
 
 - Download the Software from official distribution channels.
 - Install and execute the Software on compatible Windows systems.
-- Use the Software for its intended purposes.
-- Create personal backups of the downloaded installation files.
+- Use the Software for its intended purposes within the scope of this license.
+- Install the Software on multiple personal devices under their control, provided that the use remains personal and non-commercial.
+- Create personal backup copies of the downloaded installation files.
+- Share links to the official distribution repository or official download pages.
 
-Any other use requires prior written authorization from the rights holder.
+The following uses are not authorized without prior written permission from the rights holder:
+
+- Professional or business use.
+- Use within a commercial activity or for the benefit of a commercial organization.
+- Use to provide paid services or generate revenue.
+- Integration into a commercial product, service or workflow.
+- Any other use outside the personal, non-commercial scope defined above.
+
+The Software is provided free of charge. No payment or subscription is required for the authorized use described in this Agreement.
+
+The rights holder may offer separate written authorizations for other types of use.
 
 ## 4. RESTRICTIONS
 
-Unless expressly authorized by the rights holder or permitted by mandatory applicable law, the user must not:
+Unless expressly authorized in writing by the rights holder or permitted by mandatory applicable law, the user must not:
 
-- Copy, reproduce or redistribute the Software to third parties.
-- Sell, rent, lease or commercially exploit the Software.
-- Modify, adapt or create derivative works based on the Software.
-- Extract, reuse or redistribute its proprietary components.
-- Reverse engineer, decompile or disassemble the Software for the purpose of recovering its source code or reproducing its proprietary algorithms.
-- Remove or alter copyright notices or ownership information.
-- Circumvent technical protection mechanisms.
+- Copy, reproduce, publish, distribute, share or make the compiled Software available to third parties, including through websites, file-sharing platforms or other distribution channels.
+- Redistribute modified or unmodified copies of the Software, whether free of charge or for payment.
+- Sell, rent, lease, sublicense or commercially exploit the Software.
+- Use the Software for commercial, professional or revenue-generating purposes.
+- Modify, adapt, translate or create derivative works based on the Software.
+- Extract, reuse, reproduce or redistribute its proprietary components, algorithms or processing methods.
+- Reverse engineer, decompile or disassemble the Software for the purpose of recovering its source code, reconstructing its proprietary implementation or reproducing its proprietary algorithms.
+- Remove, alter or conceal copyright notices or ownership information.
+- Circumvent technical protection mechanisms or licensing restrictions.
+- Use the Software or its components as the basis for developing or distributing a competing product by reproducing protected elements.
 
-Nothing in this Agreement shall restrict rights that cannot legally be excluded under applicable law, including mandatory exceptions relating to software interoperability.
+Sharing links to official MyDS distribution pages is permitted. Sharing copies of the executable itself is not permitted without prior written authorization.
 
-## 5. BETA VERSIONS
+Nothing in this Agreement shall restrict rights that cannot legally be excluded under applicable law, including mandatory exceptions relating to software interoperability and other statutory rights.
 
-MyDS may be distributed in beta, preview or experimental versions.
+## 5. BETA, PREVIEW AND EXPERIMENTAL VERSIONS
 
-Beta versions are intended for testing and evaluation purposes.
+MyDS may be distributed in beta, preview, development or experimental versions.
 
-The user acknowledges that beta versions may:
+Such versions are provided free of charge under the same personal, non-commercial license conditions, unless expressly stated otherwise.
 
-- Contain bugs or incomplete features.
-- Produce incorrect or unexpected results.
+The user acknowledges that these versions may:
+
+- Contain bugs, incomplete features or incorrect behavior.
+- Produce inaccurate or unexpected results.
 - Experience performance or stability issues.
 - Cause data corruption or loss.
 - Be incompatible with certain hardware or software configurations.
 - Be modified, suspended or discontinued without prior notice.
 
-Beta versions are provided for testing purposes and should not be considered production-grade software.
+Beta and experimental versions are provided for testing and evaluation purposes and should not be considered production-grade software.
 
 Users are responsible for maintaining independent backups of their data.
 
-The author does not guarantee that beta versions will be maintained or that future versions will remain compatible with previous versions.
+The rights holder does not guarantee that beta versions will be maintained, that reported issues will be corrected or that future versions will remain compatible with previous versions.
 
 ## 6. DATA AND USER RESPONSIBILITY
 
@@ -93,55 +125,65 @@ The user must ensure that they have the necessary rights and authorizations to u
 
 The Software may process cycling-related information, performance measurements, race data and other user-provided information.
 
-Unless expressly stated otherwise, the author does not claim ownership of user-generated data.
+Unless expressly stated otherwise, the rights holder does not claim ownership of user-generated data.
 
 The user is responsible for:
 
 - Maintaining appropriate backups.
-- Verifying the accuracy of results.
-- Ensuring that imported data is lawfully obtained.
+- Verifying the accuracy and relevance of results.
+- Ensuring that imported data is lawfully obtained and used.
 - Checking the suitability of the Software for their intended use.
+- Ensuring that their use of the Software complies with applicable laws and regulations.
 
 The Software must not be considered a substitute for professional advice or independent verification where accuracy is critical.
 
-## 7. UPDATES AND SUPPORT
+## 7. UPDATES, MAINTENANCE AND SUPPORT
 
-The author may provide updates, improvements, bug fixes or new versions.
+The rights holder may provide updates, improvements, bug fixes or new versions free of charge.
 
-There is no general obligation to provide updates, technical support or maintenance unless expressly agreed otherwise.
+There is no general obligation to provide updates, technical support, maintenance or continued availability of the Software unless expressly agreed otherwise in writing.
 
-The author reserves the right to modify, suspend or discontinue the distribution of the Software.
+The rights holder reserves the right to modify, suspend, discontinue or withdraw the distribution of the Software at any time, subject to applicable law.
 
-Updates may introduce changes to functionality, compatibility or system requirements.
+Updates may introduce changes to functionality, compatibility, system requirements or license terms.
+
+The rights holder does not guarantee that every previous version will remain available for download.
 
 ## 8. THIRD-PARTY COMPONENTS
 
-The Software may incorporate third-party libraries, tools or components.
+The Software may incorporate third-party libraries, tools, modules or other components.
 
-Such components may be subject to their own licenses and terms of use.
+Such components may be subject to their own licenses, including open-source licenses and proprietary licenses.
 
-Where applicable, the relevant third-party license terms remain applicable to those components.
+Where applicable, the relevant third-party license terms remain applicable to those components and may grant rights or impose obligations independently of this Agreement.
 
-This Agreement does not override the rights granted by third-party open-source licenses.
+This Agreement does not override, restrict or replace rights granted by applicable third-party licenses.
+
+The rights holder retains ownership of the original MyDS code, architecture, algorithms and other original elements, subject to the rights of third-party component owners.
+
+A list of relevant third-party components and their applicable licenses may be provided with the Software or through the official distribution repository.
 
 ## 9. WARRANTY DISCLAIMER
 
-To the extent permitted by applicable law, the Software is provided "AS IS" and "AS AVAILABLE".
+To the extent permitted by applicable law, the Software is provided "AS IS" and "AS AVAILABLE", free of charge.
 
-The author does not guarantee:
+The rights holder does not guarantee:
 
 - Uninterrupted operation.
 - Error-free execution.
-- Compatibility with all Windows systems.
-- Accuracy or completeness of all calculations and analyses.
+- Compatibility with all Windows systems or hardware configurations.
+- Accuracy or completeness of all calculations, analyses or results.
 - Availability of external services or data sources.
 - Suitability for a particular purpose.
+- Preservation of data or compatibility between different versions.
+
+The user acknowledges that the Software is provided without a fee and that its use is undertaken at their own discretion and risk, subject to mandatory applicable legal protections.
 
 Nothing in this section excludes mandatory warranties or consumer rights applicable under the laws governing the user.
 
 ## 10. LIMITATION OF LIABILITY
 
-To the extent permitted by applicable law, the author shall not be liable for indirect or consequential damages resulting from the use or inability to use the Software.
+To the extent permitted by applicable law, the rights holder shall not be liable for indirect or consequential damages resulting from the use of, or inability to use, the Software.
 
 This may include, where legally permissible:
 
@@ -150,6 +192,7 @@ This may include, where legally permissible:
 - Loss of revenue.
 - Operational interruptions.
 - Damage resulting from incorrect or incomplete results.
+- Incompatibility with hardware, software or external services.
 
 Nothing in this Agreement excludes or limits liability where such exclusion or limitation is prohibited by mandatory applicable law, including liability arising from intentional misconduct or other circumstances for which liability cannot legally be excluded.
 
@@ -157,19 +200,23 @@ Nothing in this Agreement excludes or limits liability where such exclusion or l
 
 This license remains effective while the user complies with this Agreement.
 
-In the event of a material breach, the author may terminate the license, subject to applicable law.
+In the event of a material breach of this Agreement, the rights holder may terminate the license, subject to applicable law.
 
 Upon termination, the user must cease using the Software and delete copies in their possession, except where retention is required or permitted by applicable law.
 
+Termination does not affect intellectual property rights or other provisions that are intended to survive termination.
+
 ## 12. CHANGES TO THIS AGREEMENT
 
-The author may revise this Agreement when necessary.
+The rights holder may revise this Agreement when necessary.
 
-The applicable version will be identified by its version number and publication date.
+The applicable version will be identified by its version number and publication date and made available through the official distribution channels.
 
 Material changes will be communicated through the official distribution channels where reasonably practicable.
 
-Continued use of a new version of the Software does not override mandatory legal requirements concerning acceptance of contractual changes.
+Where required by applicable law, acceptance of revised terms will be obtained before the revised terms apply to the user.
+
+Continued use of the Software does not override mandatory legal requirements concerning acceptance of contractual changes.
 
 ## 13. GOVERNING LAW
 
@@ -184,12 +231,20 @@ Any dispute shall be submitted to the competent courts in accordance with applic
 For questions concerning this Agreement, licensing or authorization requests, please contact:
 
 **Software:** MyDS  
-**Rights holder:** Paskeyes
+**Rights holder:** Paskeyes  
 **Contact:** contact@paskeyes.com  
 **Official distribution:** https://github.com/paskeyes/MyDS-Dist
 
 ---
 
-**Copyright © [2026] [Paskeyes]. All rights reserved.**
+**Copyright © 2026 Paskeyes. All rights reserved.**
 
-MyDS is proprietary software. No rights are granted except those expressly stated in this Agreement.
+MyDS is proprietary freeware distributed exclusively in compiled executable form.
+
+The Software is provided free of charge for personal, non-commercial use only.
+
+No source code is made available or licensed under this Agreement.
+
+No rights are granted except those expressly stated in this Agreement.
+
+Third-party components remain subject to their respective licenses.
