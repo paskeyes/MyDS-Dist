@@ -184,9 +184,9 @@ Any dispute shall be submitted to the competent courts in accordance with applic
 For questions concerning this Agreement, licensing or authorization requests, please contact:
 
 **Software:** MyDS  
-**Rights holder:** [Your name or company name]  
-**Contact:** [Your contact email]  
-**Official distribution:** [URL of the MyDS-Dist GitHub repository]
+**Rights holder:** Paskeyes
+**Contact:** contact@paskeyes.com  
+**Official distribution:** https://github.com/paskeyes/MyDS-Dist
 
 ---
 
