@@ -3,6 +3,14 @@
 Welcome to the official distribution repository of MyDS.
 
 MyDS is a Windows desktop application dedicated to cycling race data analysis, monitoring and performance insights on TrainingPeaks Virtual.
+What will give you MyDS ? 
+- Main Overlay :
+  - Gap monitoring with adjascent groups
+  - Rate & possible ETA with these groups
+  - Analysis of relays if the local group is relatively small, who are the motor, who are hidding etc...
+  - RealTime events detection and notification
+- Radio Overlay :
+  - Dedicated message from your Virtual 'Directeur Sportif' giving you important alerts & events along your race
 
 ## Downloads
 
