@@ -1,0 +1,8 @@
+{
+  "tracked_rider": "FOCUS",
+  "database": "tpv.db",
+
+  "broadcast_directory": "%USERPROFILE%\\Documents\\TPVirtual\\Broadcast",
+
+  "watchdog_debounce_ms": 250
+}
