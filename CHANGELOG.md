@@ -1,4 +1,10 @@
 TO BE DOCUMENTED
+
+v0.11A1: First public "release"
+  - Changes in color of the main overlay + transparency
+  - Reset button on the relay analysis
+=> Improvement from v0.09 are still under dev. // not published yet
+
 V0.09:
 Actual version status : 
   - Overlay general is active & working. (front/rear info, relay when possible, real-time events)
