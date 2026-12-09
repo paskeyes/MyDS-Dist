@@ -1,6 +1,7 @@
 TO BE DOCUMENTED
 
-v0.11A1: First public "release"
+v0.11A2: First public "release"
+  - Cleaning DB at start
   - Changes in color of the main overlay + transparency
   - Reset button on the relay analysis
 => Improvement from v0.09 are still under dev. // not published yet
