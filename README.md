@@ -27,7 +27,7 @@ They may contain bugs, incomplete features or compatibility issues.
 ## Installation
 
 1. Download the latest Windows executable from Releases.
-2. Check the SHA-256 checksum provided with the release.
+2. Check the SHA-256 checksum provided with the release (or not).
 3. Make sure you've activated "broadcast" in your TPV application.
 4. Modify the JSON file to adapt to your configuration
 5. Run the downloaded executable.
