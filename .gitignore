@@ -35,4 +35,3 @@ config.local.json
 *.build/
 *.dist/
 *.onefile-build/
-*.exe
